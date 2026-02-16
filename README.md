@@ -1,2 +1,2 @@
 # 429Test
-testing out github instructions
+Repository for git setup, Ari Dang
